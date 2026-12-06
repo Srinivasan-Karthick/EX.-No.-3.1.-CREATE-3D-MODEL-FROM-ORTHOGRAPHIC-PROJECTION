@@ -1,5 +1,10 @@
-# EX. No.3.1. CREATE 3D MODEL FROM ORTHOGRAPHIC PROJECTION
-## DATE:
+### EX.-No.-3.1.-CREATE-3D-MODEL-FROM-ORTHOGRAPHIC-PROJECTION
+
+## DATE: 02/11/2026
+
+## NAME: SRINIVASAN K
+
+## REF NO.: 26018349
 
 ## AIM:
 To create a 3D model from given orthographic projection.
@@ -11,36 +16,30 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+Step 1 Select the top view and create a sketch. Draw an outer rectangle and then draw the U-shaped profile using the Line tool. Set the thickness of the upper and lower arms to 11 mm. The gap between the two arms is 18 mm. The overall length of the main body is 52 mm. Extrude the sketch by 32 mm.
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
+<img width="437" height="641" alt="image" src="https://github.com/user-attachments/assets/8b1c020a-b7bc-4571-8b51-59153d325321" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+Step 2 Select the right side view and draw a circle of diameter 18 mm inside the rectangle. Extrude the circle by 32 mm.
 
-5.	Use inspect feature to measure the dimensions of sketch.
+<img width="440" height="250" alt="image" src="https://github.com/user-attachments/assets/3e87be52-1c59-4dc3-bc6f-246d99f101b0" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
+Step 3 Select the right side view and draw a circle of diameter 16 mm at the centre, at a distance of 32 mm from the side of the rectangle. Extrude the circle by -72 mm.
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Step 4 After creating the hole, select the Fillet option, pick the two corners of the left arm and the two corners of the right arm, and apply a fillet of 16 mm. Once done, go to Design, choose Drawing and select From Design. Place the front view, top view, side view and isometric view on the sheet.
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
+<img width="515" height="862" alt="image" src="https://github.com/user-attachments/assets/0f8c1e25-6e7a-4092-9c41-ef3bc4c1c9a4" />
 
-7.	Use extrude option to convert 3D model from sketch
+<img width="512" height="410" alt="image" src="https://github.com/user-attachments/assets/afebc53d-7c27-4c62-931b-953df4da7db6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
+## SKETCH
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
+<img width="875" height="763" alt="image" src="https://github.com/user-attachments/assets/b380c7ae-114e-423b-816d-4a75eddc21e1" />
 
 ## OUTPUT:
+
+<img width="982" height="720" alt="image" src="https://github.com/user-attachments/assets/87ab1336-0f74-4531-a7c5-0e299679e929" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
